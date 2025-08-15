@@ -1,0 +1,700 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\persistance\\data\\dbcontextbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|solutionrelative:persistance\\data\\dbcontextbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\persistance\\data\\dematcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|solutionrelative:persistance\\data\\dematcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|solutionrelative:api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Migrations\\20250813163423_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Persistance\\Migrations\\20250813163423_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\interfaces\\idematcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\interfaces\\idematcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\productfeatures\\queries\\getallproductnewquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\productfeatures\\queries\\getallproductnewquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\api\\extension\\contextextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|solutionrelative:api\\extension\\contextextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\api\\extension\\swaggerextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|solutionrelative:api\\extension\\swaggerextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Dockerfile-init||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dockerfile-init||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\YassineChbinou\\Desktop\\stage\\Clean Architecteur01\\Clean Architecteur01\\Persistance\\Migrations\\20250809135853_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\productfeatures\\commands\\addproductcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\productfeatures\\commands\\addproductcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\productfeatures\\commands\\deleteproductcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\productfeatures\\commands\\deleteproductcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\productfeatures\\commands\\updateproductcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\productfeatures\\commands\\updateproductcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\productfeatures\\queries\\getlistproductquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\productfeatures\\queries\\getlistproductquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\productfeatures\\queries\\getproductbyidnewquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\productfeatures\\queries\\getproductbyidnewquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\productfeatures\\queries\\getproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\productfeatures\\queries\\getproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\productfeatures\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\productfeatures\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|solutionrelative:api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\api\\controllers\\testcontrollernew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|solutionrelative:api\\controllers\\testcontrollernew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\persistance\\data\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|solutionrelative:persistance\\data\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\persistance\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|solutionrelative:persistance\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\interfaces\\ireadonlyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\interfaces\\ireadonlyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\mappings\\automapperprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\mappings\\automapperprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\productfeatures\\validators\\addproductcommandnewvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\productfeatures\\validators\\addproductcommandnewvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FA5FD672-A52F-492E-B5B5-6C63372B865A}|API\\API.csproj|solutionrelative:api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\persistance\\repositories\\testrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11ABDD86-2ACD-474F-999E-FA031E1EC47C}|Persistance\\Persistance.csproj|solutionrelative:persistance\\repositories\\testrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\interfaces\\itestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\interfaces\\itestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\testfeature\\commands\\deletetestcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\testfeature\\commands\\deletetestcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\testfeature\\commands\\addtestcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\testfeature\\commands\\addtestcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\productfeatures\\validators\\updateproductcommandnewvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\productfeatures\\validators\\updateproductcommandnewvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\testfeature\\validators\\updatetestcommandnewvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\testfeature\\validators\\updatetestcommandnewvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\domain\\common\\validationconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\common\\validationconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\testfeature\\commands\\updatetestcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\testfeature\\commands\\updatetestcommandnew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\testfeature\\queries\\getalltestnewquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\testfeature\\queries\\getalltestnewquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\features\\testfeature\\dtos\\testdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\features\\testfeature\\dtos\\testdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\domain\\entities\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A081859-EA41-44B6-B799-CF84F0C4EE2E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|c:\\users\\yassinechbinou\\desktop\\stage\\project\\back\\cleanarchitecteur01\\application\\interfaces\\icontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1304038-8445-4DAE-B527-250FC828FE7F}|Application\\Application.csproj|solutionrelative:application\\interfaces\\icontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250813163423_InitCreate.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Migrations\\20250813163423_InitCreate.cs",
+              "RelativeDocumentMoniker": "Persistance\\Migrations\\20250813163423_InitCreate.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Migrations\\20250813163423_InitCreate.cs",
+              "RelativeToolTip": "Persistance\\Migrations\\20250813163423_InitCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T16:34:23.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SwaggerExtension.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\Extension\\SwaggerExtension.cs",
+              "RelativeDocumentMoniker": "API\\Extension\\SwaggerExtension.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\Extension\\SwaggerExtension.cs",
+              "RelativeToolTip": "API\\Extension\\SwaggerExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T13:50:37.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dockerfile-init",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Dockerfile-init",
+              "RelativeDocumentMoniker": "Dockerfile-init",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Dockerfile-init",
+              "RelativeToolTip": "Dockerfile-init",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-13T10:10:35.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-13T09:59:21.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250809135853_InitCreate.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\Clean Architecteur01\\Clean Architecteur01\\Persistance\\Migrations\\20250809135853_InitCreate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Clean Architecteur01\\Clean Architecteur01\\Persistance\\Migrations\\20250809135853_InitCreate.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\Clean Architecteur01\\Clean Architecteur01\\Persistance\\Migrations\\20250809135853_InitCreate.cs",
+              "RelativeToolTip": "..\\..\\..\\Clean Architecteur01\\Clean Architecteur01\\Persistance\\Migrations\\20250809135853_InitCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T13:58:53.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-01T18:02:58.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbContextBase.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Data\\DbContextBase.cs",
+              "RelativeDocumentMoniker": "Persistance\\Data\\DbContextBase.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Data\\DbContextBase.cs",
+              "RelativeToolTip": "Persistance\\Data\\DbContextBase.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAYwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T01:21:53.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Data\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Persistance\\Data\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Data\\UnitOfWork.cs",
+              "RelativeToolTip": "Persistance\\Data\\UnitOfWork.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwD0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T12:52:39.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IReadOnlyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Interfaces\\IReadOnlyRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IReadOnlyRepository.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Interfaces\\IReadOnlyRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IReadOnlyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T12:49:52.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AutoMapperProfiles.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Mappings\\AutoMapperProfiles.cs",
+              "RelativeDocumentMoniker": "Application\\Mappings\\AutoMapperProfiles.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Mappings\\AutoMapperProfiles.cs",
+              "RelativeToolTip": "Application\\Mappings\\AutoMapperProfiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:06:08.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAqwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:50:23.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UpdateTestCommandNewValidator.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Validators\\UpdateTestCommandNewValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\TestFeature\\Validators\\UpdateTestCommandNewValidator.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Validators\\UpdateTestCommandNewValidator.cs",
+              "RelativeToolTip": "Application\\Features\\TestFeature\\Validators\\UpdateTestCommandNewValidator.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:39:30.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ValidationConstants.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Domain\\Common\\ValidationConstants.cs",
+              "RelativeDocumentMoniker": "Domain\\Common\\ValidationConstants.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Domain\\Common\\ValidationConstants.cs",
+              "RelativeToolTip": "Domain\\Common\\ValidationConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:32:36.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ContextExtension.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\Extension\\ContextExtension.cs",
+              "RelativeDocumentMoniker": "API\\Extension\\ContextExtension.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\Extension\\ContextExtension.cs",
+              "RelativeToolTip": "API\\Extension\\ContextExtension.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:42:48.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ITestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Interfaces\\ITestRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\ITestRepository.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Interfaces\\ITestRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\ITestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:08:06.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AddProductCommandNew.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Commands\\AddProductCommandNew.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\ProductFeatures\\Commands\\AddProductCommandNew.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Commands\\AddProductCommandNew.cs",
+              "RelativeToolTip": "Application\\Features\\ProductFeatures\\Commands\\AddProductCommandNew.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T14:00:53.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Repositories\\TestRepository.cs",
+              "RelativeDocumentMoniker": "Persistance\\Repositories\\TestRepository.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Repositories\\TestRepository.cs",
+              "RelativeToolTip": "Persistance\\Repositories\\TestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:07:37.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AddProductCommandNewValidator.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Validators\\AddProductCommandNewValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\ProductFeatures\\Validators\\AddProductCommandNewValidator.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Validators\\AddProductCommandNewValidator.cs",
+              "RelativeToolTip": "Application\\Features\\ProductFeatures\\Validators\\AddProductCommandNewValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:06:44.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TestControllerNew.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\Controllers\\TestControllerNew.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\TestControllerNew.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\Controllers\\TestControllerNew.cs",
+              "RelativeToolTip": "API\\Controllers\\TestControllerNew.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:50:30.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:09:56.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "API.csproj",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\API.csproj",
+              "RelativeDocumentMoniker": "API\\API.csproj",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\API.csproj",
+              "RelativeToolTip": "API\\API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-23T16:23:31.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UpdateProductCommandNewValidator.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Validators\\UpdateProductCommandNewValidator.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\ProductFeatures\\Validators\\UpdateProductCommandNewValidator.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Validators\\UpdateProductCommandNewValidator.cs",
+              "RelativeToolTip": "Application\\Features\\ProductFeatures\\Validators\\UpdateProductCommandNewValidator.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABIAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:07:13.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GetAllTestNewQuery.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Queries\\GetAllTestNewQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\TestFeature\\Queries\\GetAllTestNewQuery.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Queries\\GetAllTestNewQuery.cs",
+              "RelativeToolTip": "Application\\Features\\TestFeature\\Queries\\GetAllTestNewQuery.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:05:31.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GetProductByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Queries\\GetProductByIdQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\ProductFeatures\\Queries\\GetProductByIdQuery.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Queries\\GetProductByIdQuery.cs",
+              "RelativeToolTip": "Application\\Features\\ProductFeatures\\Queries\\GetProductByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:04:37.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetProductByIdNewQuery.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Queries\\GetProductByIdNewQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\ProductFeatures\\Queries\\GetProductByIdNewQuery.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Queries\\GetProductByIdNewQuery.cs",
+              "RelativeToolTip": "Application\\Features\\ProductFeatures\\Queries\\GetProductByIdNewQuery.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:04:13.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetListProductQuery.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Queries\\GetListProductQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\ProductFeatures\\Queries\\GetListProductQuery.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Queries\\GetListProductQuery.cs",
+              "RelativeToolTip": "Application\\Features\\ProductFeatures\\Queries\\GetListProductQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:03:35.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetAllProductNewQuery.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Queries\\GetAllProductNewQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\ProductFeatures\\Queries\\GetAllProductNewQuery.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Queries\\GetAllProductNewQuery.cs",
+              "RelativeToolTip": "Application\\Features\\ProductFeatures\\Queries\\GetAllProductNewQuery.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:03:12.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DeleteTestCommandNew.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Commands\\DeleteTestCommandNew.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\TestFeature\\Commands\\DeleteTestCommandNew.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Commands\\DeleteTestCommandNew.cs",
+              "RelativeToolTip": "Application\\Features\\TestFeature\\Commands\\DeleteTestCommandNew.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T14:19:24.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AddTestCommandNew.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Commands\\AddTestCommandNew.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\TestFeature\\Commands\\AddTestCommandNew.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Commands\\AddTestCommandNew.cs",
+              "RelativeToolTip": "Application\\Features\\TestFeature\\Commands\\AddTestCommandNew.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T14:06:26.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Dtos\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\ProductFeatures\\Dtos\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Dtos\\ProductDTO.cs",
+              "RelativeToolTip": "Application\\Features\\ProductFeatures\\Dtos\\ProductDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T14:07:26.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Dtos\\TestDTO.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\TestFeature\\Dtos\\TestDTO.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Dtos\\TestDTO.cs",
+              "RelativeToolTip": "Application\\Features\\TestFeature\\Dtos\\TestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T14:03:10.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UpdateTestCommandNew.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Commands\\UpdateTestCommandNew.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\TestFeature\\Commands\\UpdateTestCommandNew.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\TestFeature\\Commands\\UpdateTestCommandNew.cs",
+              "RelativeToolTip": "Application\\Features\\TestFeature\\Commands\\UpdateTestCommandNew.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwCUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T14:02:20.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateProductCommandNew.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Commands\\UpdateProductCommandNew.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\ProductFeatures\\Commands\\UpdateProductCommandNew.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Commands\\UpdateProductCommandNew.cs",
+              "RelativeToolTip": "Application\\Features\\ProductFeatures\\Commands\\UpdateProductCommandNew.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAADQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T14:02:09.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeleteProductCommandNew.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Commands\\DeleteProductCommandNew.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\ProductFeatures\\Commands\\DeleteProductCommandNew.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Features\\ProductFeatures\\Commands\\DeleteProductCommandNew.cs",
+              "RelativeToolTip": "Application\\Features\\ProductFeatures\\Commands\\DeleteProductCommandNew.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T14:01:37.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Persistance\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Persistance\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:49:21.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:48:40.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\API\\appsettings.Development.json",
+              "RelativeToolTip": "API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-23T13:38:56.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDematContext.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Interfaces\\IDematContext.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IDematContext.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Interfaces\\IDematContext.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IDematContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:30:07.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IContext.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Interfaces\\IContext.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IContext.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Application\\Interfaces\\IContext.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:28:58.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DematContext.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Data\\DematContext.cs",
+              "RelativeDocumentMoniker": "Persistance\\Data\\DematContext.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Persistance\\Data\\DematContext.cs",
+              "RelativeToolTip": "Persistance\\Data\\DematContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:27:43.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Test.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Domain\\Entities\\Test.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Test.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Domain\\Entities\\Test.cs",
+              "RelativeToolTip": "Domain\\Entities\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:23:31.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\YassineChbinou\\Desktop\\stage\\project\\back\\CleanArchitecteur01\\Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:23:28.5Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
