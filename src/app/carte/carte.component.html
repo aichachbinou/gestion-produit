@@ -1,0 +1,38 @@
+<div class="page-layout">
+  <app-sidebar (filterChanged)="onFilterChanged($event)">
+     
+  </app-sidebar>
+
+  <div class="main-content">
+    <div class="row justify-content-center">
+      <div
+        class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4"
+        *ngFor="let carte of filteredProduits"
+      >
+        <div class="card">
+          <div class="card-header text-center">
+            <h2>{{ carte.name }}</h2>
+          </div>
+          <div class="card-body">
+            <div class="image-container">
+              <img [src]="carte.genre" [alt]="carte.name" />
+            </div>
+            <p class="description">{{ carte.description }}</p>
+            <p class="prix">{{ carte.price }} €</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-update" [routerLink]="['/details', carte.id]">Details</button>
+            <button class="btn-view" [routerLink]="['/update', carte.id]">Update</button>
+            <button class="btn-delete" (click)="openDeletePopup(carte)">Delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <app-delete
+    [visible]="showDeletePopup"
+    (confirm)="handleConfirmDelete()"
+    (cancel)="handleCancelDelete()"
+  ></app-delete>
+</div>

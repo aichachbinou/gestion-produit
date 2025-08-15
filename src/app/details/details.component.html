@@ -1,0 +1,14 @@
+<div class="product-details" *ngIf="produit">
+  <div class="product-info">
+    <img [src]="produit.genre || 'assets/no-image.png'" [alt]="produit.name" />
+    <div class="product-text">
+      <h2>{{ produit.name }}</h2>
+      <p><strong>Brand:</strong> {{ produit.brand }}</p>
+      <p><strong>Description:</strong> {{ produit.description }}</p>
+      <p><strong>Price:</strong> <span class="price">{{ produit.price }} €</span></p>
+      <p><strong>Volume:</strong> {{ produit.volume }} ml</p>
+      <p><strong>Stock:</strong> {{ produit.stock  }}</p>
+      <p><strong>Reference:</strong> #DG00{{ produit.id }}</p>
+    </div>
+  </div>
+</div>

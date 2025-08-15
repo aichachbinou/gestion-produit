@@ -1,0 +1,108 @@
+.hero-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to bottom right, #fdebd3, #f7d8a7);
+  padding: 60px 80px;
+  min-height: 100vh;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  color: #2a2a2a;
+
+  margin-bottom: 20px;
+  font-family: 'Great Vibes', cursive;
+}
+
+.hero-text p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.hero-buttons a {
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-family: 'Segoe UI', sans-serif;
+  display: inline-block;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Buy Now button */
+.btn-buy {
+  background-color: #000;
+  color: white;
+  border: none;
+}
+
+.btn-buy:hover {
+  background-color: #D4A373;
+  color: white;
+}
+
+/* Learn More button */
+.btn-learn {
+  background-color: transparent;
+  color: #D4A373;
+  border: 2px solid #D4A373;
+}
+
+.btn-learn:hover {
+  background-color: #D4A373;
+  color: white;
+}
+
+
+.hero-image img {
+  width: 350px;
+  max-width: 100%;
+  border: 5px solid #D4A373; /* bordure rose gold */
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* ombre douce */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hero-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+.hero-image {
+  position: relative;
+}
+.hero-image::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle at center, #f3c6a7 0%, transparent 70%);
+  z-index: 0;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.hero-image img {
+  position: relative;
+  z-index: 1;
+}
+

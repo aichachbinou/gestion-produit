@@ -1,0 +1,56 @@
+<div class="form-container">
+  <div class="form-card">
+    <h2 class="form-title">Add a Product</h2>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label>Reference</label>
+        <input type="number" formControlName="reference" placeholder="Ex: 1001" required />
+      </div>
+
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" formControlName="name" placeholder="Product name" required />
+      </div>
+
+      <div class="form-group">
+        <label>Brand</label>
+        <input type="text" formControlName="brand" placeholder="Brand" />
+      </div>
+
+      <div class="form-group">
+        <label>Description</label>
+        <textarea formControlName="description" rows="3" placeholder="Description"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Volume</label>
+        <input type="text" formControlName="volume" placeholder="Ex: 100ml" />
+      </div>
+
+      <div class="form-group">
+        <label>Price</label>
+        <input type="text" formControlName="price" placeholder="Ex: 120.00" required />
+      </div>
+
+      <div class="form-group">
+              <input type="file" (change)="onImageSelected($event)" accept="genre/*" />
+      <img *ngIf="imagePreview" [src]="imagePreview" alt="Preview" width="200" />
+      <div *ngIf="submitted && form.get('genre')?.invalid">Image requise</div>
+      </div>
+
+      <div class="form-group">
+        <label>Stock</label>
+        <input type="text" formControlName="stock" placeholder="Ex: 15" />
+      </div>
+
+      <div class="form-group">
+        <label>Category</label>
+        <input type="text" formControlName="category" placeholder="Category" />
+      </div>
+
+      <button type="submit" class="submit-button">Save</button>
+    </form>
+    <p>{{ message }}</p>
+  </div>
+</div>
